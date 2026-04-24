@@ -1,0 +1,63 @@
+.lessons-page {
+  display: flex;
+  gap: 30px;
+  padding: 30px;
+  max-width: 1400px;
+  margin: auto;
+}
+
+/* VIDEO SECTION */
+.video-section {
+  flex: 3;
+}
+
+.video-section iframe {
+  width: 100%;
+  height: 450px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.video-section h2 {
+  margin: 10px 0 5px;
+}
+
+.video-section p {
+  color: #555;
+}
+
+/* LESSON LIST */
+.lesson-list {
+  flex: 1;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+.lesson-list h3 {
+  margin-bottom: 15px;
+}
+
+.lesson-item {
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  gap: 10px;
+  margin-bottom: 8px;
+  transition: background 0.2s;
+}
+
+.lesson-item:hover {
+  background: #f5f7ff;
+}
+
+.lesson-item.active {
+  background: #667eea;
+  color: white;
+}
+
+.lesson-number {
+  font-weight: bold;
+}
